@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://privacysafe.app"><img src="../assets/privacysafe_horizontal_logo_lock_reg_padded.svg" width="600" alt="PrivacySafe" /></a>
+  <a href="https://privacysafe.app"><img src="assets/privacysafe_horizontal_logo_lock_reg_padded.svg" width="600" alt="PrivacySafe" /></a>
 </p>
 
 <h1 align="center">Your Private Life, Locked In</h1>
@@ -19,7 +19,7 @@ PrivacySafe is built from Free/Libre and Open Source Software (FLOSS) with an em
 ## 🔐 PrivacySafe Locker
 
 <p align="center">
-  <a href="https://privacysafe.locker"><img src="../assets/privacysafe_locker.svg" width="360" alt="PrivacySafe Locker" /></a>
+  <a href="https://privacysafe.locker"><img src="assets/privacysafe_locker.svg" width="360" alt="PrivacySafe Locker" /></a>
 </p>
 
 <h3 align="center">Share without worry.</h3>
