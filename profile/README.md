@@ -65,11 +65,12 @@ The modular suite brings private communications, encrypted storage, password man
 
 ### Suite applications
 
-* **[PrivacySafe Contacts](https://github.com/PrivacySafe/contacts.app.privacysafe.io):** Private address book.
-* **[PrivacySafe Chat](https://github.com/PrivacySafe/chat.app.privacysafe.io):** End-to-end encrypted text, voice, and video.
+* **[PrivacySafe Lounge](https://github.com/PrivacySafe/lounge.app.privacysafe.io):** End-to-end encrypted text, voice, and video.
+* **[PrivacySafe People](https://github.com/PrivacySafe/people.app.privacysafe.io):** Private address book.
 * **[PrivacySafe Treasure](https://github.com/PrivacySafe/treasure.app.privacysafe.io):** Secure vault for passwords, recovery phrases, and sensitive records.
-* **[PrivacySafe Storage](https://github.com/PrivacySafe/files.app.privacysafe.io) (Beta):** Encrypted files and shared folders.
-* **[PrivacySafe Inbox](https://github.com/PrivacySafe/inbox.app.privacysafe.io) (Beta):** Secure messaging designed as an alternative to conventional email.
+* **[PrivacySafe Desk](https://github.com/PrivacySafe/desk.app.privacysafe.io) (Beta):** Secure messaging designed as an alternative to conventional email.
+* **[PrivacySafe Mailbox](https://github.com/PrivacySafe/mailbox.app.privacysafe.io) (Beta):** Encrypted files and shared folders.
+* **[PrivacySafe Library](https://github.com/PrivacySafe/library.app.privacysafe.io) (Beta):** Secure messaging designed as an alternative to conventional email.
 * **[PrivacySafe App Store](https://github.com/PrivacySafe/launcher.app.privacysafe.io):** Application discovery and distribution within PrivacySafe.
 
 ### Platform and distribution repositories
